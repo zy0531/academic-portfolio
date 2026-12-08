@@ -121,7 +121,6 @@ const Portfolio = () => {
             <div className="space-y-1">
               <h1 className="text-2xl font-bold text-stone-900">Yu (Brooke) Zhao</h1>
               <p className="text-stone-700 font-medium text-sm">Assistant Professor</p>
-              <p className="text-stone-500 text-sm">Software Engineering & Game Development</p>
               <p className="text-stone-500 text-sm">Kennesaw State University</p>
             </div>
 
