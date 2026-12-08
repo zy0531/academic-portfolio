@@ -371,6 +371,7 @@ const Portfolio = () => {
             <div className="mb-8">
               <h3 className="font-bold text-stone-900 mb-3 text-lg">Committee Member</h3>
               <ul className="list-disc list-inside text-stone-700 text-sm space-y-1 ml-2">
+                <li>International Program Committee Member, ACM VRST (2026)</li>
                 <li>International Program Committee Member, IEEE VR (2026)</li>
                 <li>International Program Committee Member, IEEE ISMAR (2025)</li>
               </ul>
