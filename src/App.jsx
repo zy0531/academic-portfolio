@@ -373,7 +373,7 @@ const Portfolio = () => {
               <ul className="list-disc list-inside text-stone-700 text-sm space-y-1 ml-2">
                 <li>International Program Committee Member, ACM VRST (2026)</li>
                 <li>International Program Committee Member, IEEE VR (2026)</li>
-                <li>International Program Committee Member, IEEE ISMAR (2025)</li>
+                <li>International Program Committee Member, IEEE ISMAR (2025, 2026)</li>
               </ul>
             </div>
 
@@ -389,6 +389,7 @@ const Portfolio = () => {
                 <li>ACM International Conference on Automotive User Interfaces and Interactive Vehicular Applications (AutomotiveUI)</li>
                 <li>ACM Symposium on Spatial User Interaction (SUI)</li>
                 <li>ACM Symposium on Virtual Reality Software and Technology (VRST)</li>
+                <li>ACM Symposium on Eye Tracking Research and Applications (ETRA)</li>
               </ul>
             </div>
         </div>
